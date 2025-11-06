@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Refurb-e-Mart-OOP-main/Refurb-e-Mart-OOP-main"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Refurb-e-Mart-OOP-main",
+		"liveServer.settings.port": 5501
+	}
+}
